@@ -15,7 +15,7 @@ pip install realdata-techstack
 export REALDATA_API_KEY=rd_your_key
 ```
 
-Python 3.9 or later. Standard library only.
+Python 3.10 or later. Standard library only.
 
 ## Switch from python-Wappalyzer
 
