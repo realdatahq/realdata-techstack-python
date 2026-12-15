@@ -1,8 +1,14 @@
 # realdata-techstack (Python)
 
-Find what any website is built with: CMS, ecommerce platform, frameworks, analytics, payments, CRM, chat, CDN and hosting, each with categories and confidence.
+Drop in replacement for `python-Wappalyzer`, `wappalyzer` (wappalyzer-next) and `builtwith`: find what any website is built with, with the same calls and the same result shapes. CMS, ecommerce platform, frameworks, analytics, payments, CRM, chat, CDN and hosting, each with categories and confidence.
 
-It keeps code written for `python-Wappalyzer`, `wappalyzer` and `builtwith` working with one import change, and returns the same shapes. Detection runs on the Real Data Tech Stack API, so there is no browser, no rules file to update and no scraping on your side.
+| You use | Change |
+| --- | --- |
+| `python-Wappalyzer` (`from Wappalyzer import Wappalyzer, WebPage`) | `from realdata_techstack import Wappalyzer, WebPage`, same `Wappalyzer.latest()`, `WebPage.new_from_url()`, `analyze()` and `analyze_with_versions_and_categories()` |
+| `wappalyzer` (`from wappalyzer import analyze`) | `from realdata_techstack import analyze`, same `analyze(url)` |
+| `builtwith` (`builtwith.parse(url)`) | `from realdata_techstack import parse`, same `parse(url)` |
+
+Detection runs on the Real Data Tech Stack API, so there is no browser, no rules file to update and no scraping on your side.
 
 **A paid Real Data API key is needed for every lookup.** There is no trial key. Keys come with a lookup pack: 1,000 lookups for $3, 10,000 for $15 or 50,000 for $60, paid once, no subscription. Buy one at https://realdatahq.com/tech-stack-api?source=pypi#packs ; the key shows right after payment.
 

@@ -5,18 +5,27 @@ build-backend = "hatchling.build"
 [project]
 name = "realdata-techstack"
 version = "0.1.0"
-description = "Find what any website is built with. Replaces code written for python-Wappalyzer, wappalyzer and builtwith. Uses the Real Data Tech Stack API (paid key)."
+description = "Drop in replacement for python-Wappalyzer, wappalyzer and builtwith: find what any website is built with, same calls and result shapes. Uses the Real Data Tech Stack API (paid key)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Real Data", email = "hello@realdatahq.com" }]
-keywords = ["wappalyzer", "python-wappalyzer", "builtwith", "tech stack", "technology detection", "technographics", "cms detection"]
+keywords = ["wappalyzer", "python-wappalyzer", "python-Wappalyzer", "wappalyzer-alternative", "wappalyzer-next", "builtwith", "builtwith-api", "builtwith-alternative", "tech stack", "tech-stack", "technology detection", "website technology", "web technology", "technographics", "cms detection", "realdata"]
 classifiers = [
-  "Programming Language :: Python :: 3",
-  "Operating System :: OS Independent",
-  "Topic :: Internet :: WWW/HTTP",
+  "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Internet :: WWW/HTTP :: Site Management",
+  "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = []
 
@@ -24,6 +33,7 @@ dependencies = []
 Homepage = "https://realdatahq.com/docs/tech-stack-api?source=pypi"
 Source = "https://github.com/realdatahq/realdata-techstack-python"
 Packs = "https://realdatahq.com/tech-stack-api?source=pypi#packs"
+Issues = "https://github.com/realdatahq/realdata-techstack-python/issues"
 
 [project.scripts]
 realdata-techstack = "realdata_techstack.__main__:main"
